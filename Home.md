@@ -1,3 +1,3 @@
 Welcome to the MiaWatch wiki!
 
-<https://github.com/swiggins/MiaWatch/wiki/Test-linked-page>
+[Linked Page](https://github.com/swiggins/MiaWatch/wiki/Test-linked-page)
